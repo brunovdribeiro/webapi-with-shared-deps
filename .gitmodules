@@ -1,0 +1,4 @@
+[submodule "deps"]
+	path = deps
+	url = https://github.com/brunovdribeiro/root-deps.git
+	branch = main
